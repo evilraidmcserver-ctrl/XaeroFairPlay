@@ -1,0 +1,25 @@
+# XaeroFairPlay：登入送官方 fair-play 旗標
+# 只關 entity radar（玩家/怪物/掉落物位置）與 cave mode（洞穴圖）
+# 地表小地圖與路徑點保留。改版客戶端可忽略，不是反作弊。
+enabled: true
+
+# 加入後延遲幾 tick 再送（20 = 1 秒）
+delay-ticks: 20
+
+# 先送 reset 再送 fair-play，確保舊旗標不殘留
+send-reset-first: true
+
+# OP 是否豁免（測試時保持 false，OP 也能驗證效果）
+exempt-op: false
+
+# 名稱以此前綴開頭的玩家跳過（基岩版 . 前綴，基岩沒有 Xaero）
+skip-name-prefix: "."
+
+# 換世界時是否重送
+resend-on-world-change: false
+
+# 送出旗標後給玩家的說明（留空 = 不顯示）
+notice-message: "&8[&6小地圖&8] &7已關閉實體雷達與洞穴模式，地表地圖可正常使用。"
+
+# 主控台除錯紀錄
+debug-log: false

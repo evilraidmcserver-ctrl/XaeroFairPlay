@@ -1,0 +1,20 @@
+name: XaeroFairPlay
+version: 1.0.0
+main: me.tsukieru.xaerofairplay.XaeroFairPlayPlugin
+api-version: '26.2'
+author: tsukieru
+description: Disables Xaero entity radar and cave mode via official fair-play flags.
+commands:
+  xaerofairplay:
+    description: Xaero fair-play 管理
+    usage: /xaerofairplay [status|reload|apply <玩家>]
+    aliases: [xfp]
+    permission: xaerofairplay.admin
+    permission-message: 你沒有權限。
+permissions:
+  xaerofairplay.admin:
+    description: 管理 XaeroFairPlay
+    default: op
+  xaerofairplay.bypass:
+    description: 不受 fair-play 限制
+    default: false
